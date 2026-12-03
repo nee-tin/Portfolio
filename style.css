@@ -709,4 +709,10 @@ font-family: Arial, sans-serif;
   .highlight-card{
     max-width: 200px;
   }
+
+/* Law Firm */
+.law-img {
+    object-position: right center;
+    height: 200px;
+ 
 }
