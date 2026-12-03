@@ -683,6 +683,12 @@ font-family: Arial, sans-serif;
     font-size: 1.7rem;
     margin-bottom: 24px;
   }
+
+/* Law Firm */
+.law-img {
+    object-position: right center;
+    height: 250px;
+ 
 }
 
 
@@ -713,6 +719,6 @@ font-family: Arial, sans-serif;
 /* Law Firm */
 .law-img {
     object-position: right center;
-    height: 200px;
+    height: 250px;
  
 }
