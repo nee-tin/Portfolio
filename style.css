@@ -431,7 +431,7 @@ font-family: Arial, sans-serif;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(340px, 400px));
    justify-content: center;
-  gap: 40px;
+  gap: 64px;
   justify-items: center;
 }
 
